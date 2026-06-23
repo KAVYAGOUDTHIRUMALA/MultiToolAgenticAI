@@ -1,0 +1,12 @@
+__pycache__
+vienv
+.env
+index.html
+class9_6_26.txt
+docker-compose.db.yml
+The Ultimate Python Handbook.pdf
+.env
+TEXT2TOKENS.ipynb
+vienv/
+venvname/
+*.ipynb
